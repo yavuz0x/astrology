@@ -1,0 +1,6 @@
+fastapi==0.115.2
+uvicorn[standard]==0.32.0
+pydantic==2.9.1
+python-dotenv==1.0.1
+llama-cpp-python==0.2.90
+httpx==0.27.2

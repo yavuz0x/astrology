@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Astrology Analiz</string>
+    <string name="screen_home_title">Kişilik &amp; Doğum Tarihi Analizi</string>
+    <string name="action_name_analysis">İsim Analizi</string>
+    <string name="action_birthdate_analysis">Doğum Tarihi Analizi</string>
+    <string name="placeholder_fullname">Adınızı ve soyadınızı girin</string>
+    <string name="placeholder_birthdate">GG / AA / YYYY</string>
+    <string name="cta_analyze">Analiz Et</string>
+    <string name="cta_premium_report">Detaylı Rapor (Premium)</string>
+    <string name="cta_subscribe">Abone Ol</string>
+    <string name="premium_benefits">Aylık Premium — Reklamsız + Detaylı Analizler</string>
+    <string name="error_generic">Bir hata oluştu. Lütfen tekrar deneyin.</string>
+    <string name="menu_privacy">Gizlilik Politikası</string>
+    <string name="menu_terms">Kullanım Şartları</string>
+    <string name="menu_about">Hakkında</string>
+    <string name="menu_subscription">Abonelik Durumu</string>
+    <string name="menu_remove_ads">Reklamları Kaldır (Premium)</string>
+    <string name="analysis_result_title">Analiz Sonuçları</string>
+    <string name="analysis_loading">Analiz hazırlanıyor...</string>
+    <string name="premium_locked">Premium içerik için abone olman gerekiyor.</string>
+    <string name="premium_unlocked">Premium erişimin aktif. Keyfini çıkar!</string>
+    <string name="admob_app_id">ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY</string>
+    <string name="admob_banner_id">ca-app-pub-xxxx/bannerid</string>
+    <string name="admob_interstitial_id">ca-app-pub-xxxx/interstitialid</string>
+</resources>
